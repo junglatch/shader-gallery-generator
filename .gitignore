@@ -1,0 +1,13 @@
+# Virtual environment - never commit this
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# VS Code workspace settings
+.vscode/
