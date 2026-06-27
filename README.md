@@ -36,7 +36,7 @@ each tile is a live render.
 
 - **Shaders are self-describing.** Metadata lives in the shader file itself, so
   there is no separate manifest to keep in sync.
-- **The build is a pure function.** Source folder in, static site out — nothing
+- **The build is a pure function.** Source folder in, static site out - nothing
   stateful, easy to deploy anywhere that serves static files.
 
 ## Running it locally
