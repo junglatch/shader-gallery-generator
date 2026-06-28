@@ -9,7 +9,7 @@ A Python build step reads each shader, extracts its metadata directly from the
 source, and generates a single static page where every shader compiles and runs
 live in WebGL.
 
-**Live gallery:** [your-vercel-url-here]
+**Live gallery:** https://shader-gallery-generator.vercel.app/
 
 ---
 
