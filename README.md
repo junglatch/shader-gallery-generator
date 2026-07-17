@@ -54,8 +54,10 @@ The gallery is written to `output/index.html`.
 
 Python · Jinja2 · WebGL / GLSL
 
-## Adding a shader
+## Adding a shader [UPDATED]
 
 Drop a new `.frag` file into `shaders/` with a `// name:` and `// description:`
 comment, then re-run `python generate.py`. It appears in the gallery
 automatically.
+
+### I've added a textport and canvas to the webpage so adding a shader can now be done by pasting pure GLSL into the editor window, click 'compile' and see the result in the right-hand canvas. No cloning necessary
